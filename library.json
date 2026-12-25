@@ -1,4 +1,18 @@
 {
-  "books": [],
+  "books": [
+    {
+      "id": "my2f9mm3jkafh2",
+      "title": "Testing 1",
+      "author": "My Tom",
+      "genre": "Horror",
+      "status": "completed",
+      "rating": 5,
+      "review": "nhu cuc",
+      "finishedOn": "2026-12-24",
+      "color": 1,
+      "charm": 4,
+      "addedAt": 1798168785339
+    }
+  ],
   "checks": []
 }
