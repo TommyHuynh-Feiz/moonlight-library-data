@@ -1,9 +1,8 @@
-# Moonlight Library: the books
+# Moonlight Library: the books on show
 
-This is the list behind https://tommyhuynh-feiz.github.io/moonlight-library/
+This is the public part of https://tommyhuynh-feiz.github.io/moonlight-library/
 
-- `library.json`: every book, review and checklist item
-- `covers/`: the cover photos
+- `library.json`: the books on the Books page, with their stars and reviews
+- `covers/`: their cover photos
 
-The website changes these files when its owner edits the library. Every change is kept in the
-history, so an older version can always be brought back.
+The website changes these files when its owner puts a book on show or takes it off.
